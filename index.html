@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be Mine?</title>
+    <style>
+        body { 
+            text-align: center; 
+            font-family: 'Battambang', cursive; 
+            background-color: #ffe6e6; 
+            padding-top: 50px; 
+            overflow: hidden;
+        }
+        h1 { color: #d63384; }
+        .buttons { margin-top: 30px; position: relative; height: 300px; }
+        button { 
+            font-size: 20px; 
+            padding: 12px 25px; 
+            cursor: pointer; 
+            border-radius: 20px; 
+            border: none; 
+            transition: 0.3s;
+        }
+        #yesBtn { background-color: #ff4d4d; color: white; position: relative; z-index: 10; }
+        #noBtn { background-color: #888; color: white; position: absolute; }
+        img { border-radius: 15px; margin-bottom: 20px; width: 250px; }
+    </style>
+</head>
+<body>
+    <h1>Will you be mine? Lyda ❤️</h1>
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpwaG5ueW1mZzB3eXN4eXN4eXN4eXN4eXN4eXN4eXN4eXN4eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/c76IJLufpNUMo/giphy.gif">
+    
+    <div class="buttons">
+        <button id="yesBtn" onclick="celebrate()">Yes</button>
+        <button id="noBtn" onmouseover="moveButton()">No</button>
+    </div>
+
+    <script>
+        function moveButton() {
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 100);
+            const noBtn = document.getElementById('noBtn');
+            noBtn.style.left = x + 'px';
+            noBtn.style.top = y + 'px';
+        }
+
+        function celebrate() {
+            alert('I love you too! 🥰 ចាំជួបគ្នាណា៎!');
+            window.location.href = "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHU1MHFqZzR4ZzR4ZzR4ZzR4ZzR4ZzR4ZzR4ZzR4ZzR4ZzR4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/KZTvM7J2nN4fX6jH4j/giphy.gif";
+        }
+    </script>
+</body>
+</html>
+
